@@ -7,7 +7,7 @@
   <img src="https://shields.io" />
 </p>
 
-**Architect Quantizer** is a lightweight, open-source Python engine built by **[@Algo_Architect](https://github.com)** designed to compress Large Language Models (LLMs) into efficient **4-bit NormalFloat (NF4)** architectures using double quantization. 
+**Architect Quantizer** is a lightweight, open-source Python engine built by **[@Algo_Architect2](https://github.com)** designed to compress Large Language Models (LLMs) into efficient **4-bit NormalFloat (NF4)** architectures using double quantization. 
 
 It drastically slashes GPU VRAM memory requirements and accelerates token generation throughput—allowing startups and researchers to deploy high-end AI models on budget hardware without sacrificing accuracy.
 
@@ -73,4 +73,4 @@ If this tool helps reduce your AI infrastructure costs and you want to support o
 ---
 
 ### 📜 License
-This project is licensed under the **MIT License with Commons Clause** — free for personal, academic, and open-source use. Commercial resale or hosted SaaS redistribution requires explicit permission from `@Algo_Architect`. See the [LICENSE](LICENSE) file for details.
+This project is licensed under the **MIT License with Commons Clause** — free for personal, academic, and open-source use. Commercial resale or hosted SaaS redistribution requires explicit permission from `@Algo_Architect2`. See the [LICENSE](LICENSE) file for details.
