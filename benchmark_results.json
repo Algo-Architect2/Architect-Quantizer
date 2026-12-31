@@ -1,0 +1,104 @@
+{
+  "environment": {
+    "timestamp_utc": "2026-12-31T19:52:24Z",
+    "platform": "Linux-7.3.4-x86_64-with-glibc2.35",
+    "python": "3.10.12",
+    "cpu": "AMD EPYC 9654 96-Core Processor",
+    "cpu_count": 1,
+    "ram_total_mb": 1992.953125,
+    "packages": {
+      "torch": "2.14.1+cpu",
+      "transformers": "5.20.2",
+      "bitsandbytes": null,
+      "accelerate": null
+    },
+    "gpu": {
+      "available": false,
+      "reason": "torch.cuda.is_available() is False"
+    }
+  },
+  "model": "HuggingFaceTB/SmolLM2-135M",
+  "tokens": 64,
+  "baseline_mode": "fp32",
+  "command": "/usr/bin/python3 benchmark.py --model HuggingFaceTB/SmolLM2-135M --tokens 64 --modes fp32,fp16,4bit --repeat 3",
+  "results": [
+    {
+      "available": true,
+      "model": "HuggingFaceTB/SmolLM2-135M",
+      "mode": "fp32",
+      "device": "cpu",
+      "dtype": "float32",
+      "parameter_count": 134515008,
+      "load_seconds": 1.766571491000036,
+      "weights_memory_mb": 681.953125,
+      "weights_memory_metric": "process RSS delta from load",
+      "bits_per_weight": null,
+      "gpu": null,
+      "python": "3.10.12",
+      "torch": "2.14.1+cpu",
+      "transformers": "5.20.2",
+      "platform": "Linux-7.3.4-x86_64-with-glibc2.35",
+      "timestamp_utc": "2026-12-31T19:52:48Z",
+      "elapsed_seconds": 3.3981210210000086,
+      "prompt_tokens": 11,
+      "generated_tokens": 64,
+      "tokens_per_sec": 18.83393781577735,
+      "peak_memory_mb": 902.0390625,
+      "memory_metric": "process peak RSS delta vs. before model load",
+      "greedy": true,
+      "sample_output": "Explain the importance of efficient AI infrastructure in two sentences.\n\nThe importance of efficient AI infrastructure in two sentences\n\nThe importance of efficient AI infrastructure in two sentences\n\nThe importance of efficient AI infrastructure in two sentences\n\nThe importance of efficient AI infrastructure in two sentences\n\nThe importance of efficient AI infrastructure in two sentences\n\nThe importance of efficient AI infrastructure in",
+      "exit_code": 0,
+      "repeats": 3,
+      "tokens_per_sec_min": 18.81092164050335,
+      "tokens_per_sec_max": 19.131263516712124
+    },
+    {
+      "available": true,
+      "model": "HuggingFaceTB/SmolLM2-135M",
+      "mode": "fp16",
+      "device": "cpu",
+      "dtype": "float16",
+      "parameter_count": 134515008,
+      "load_seconds": 1.7275652590000163,
+      "weights_memory_mb": 424.69140625,
+      "weights_memory_metric": "process RSS delta from load",
+      "bits_per_weight": null,
+      "gpu": null,
+      "python": "3.10.12",
+      "torch": "2.14.1+cpu",
+      "transformers": "5.20.2",
+      "platform": "Linux-7.3.4-x86_64-with-glibc2.35",
+      "timestamp_utc": "2026-12-31T19:53:00Z",
+      "elapsed_seconds": 1.8286986730000194,
+      "prompt_tokens": 11,
+      "generated_tokens": 64,
+      "tokens_per_sec": 34.99756463157849,
+      "peak_memory_mb": 644.88671875,
+      "memory_metric": "process peak RSS delta vs. before model load",
+      "greedy": true,
+      "sample_output": "Explain the importance of efficient AI infrastructure in two sentences.\n\nThe importance of efficient AI infrastructure in two sentences\n\nThe importance of efficient AI infrastructure in two sentences\n\nThe importance of efficient AI infrastructure in two sentences\n\nThe importance of efficient AI infrastructure in two sentences\n\nThe importance of efficient AI infrastructure in two sentences\n\nThe importance of efficient AI infrastructure in",
+      "exit_code": 0,
+      "repeats": 3,
+      "tokens_per_sec_min": 34.70060012616801,
+      "tokens_per_sec_max": 35.34426891014567,
+      "deltas": {
+        "peak_memory_change_pct": -28.50789444054702,
+        "weights_memory_change_pct": -37.72425249169436,
+        "throughput_change_pct": 85.82181259120827
+      }
+    },
+    {
+      "available": false,
+      "mode": "4bit",
+      "model": "HuggingFaceTB/SmolLM2-135M",
+      "error": "4-bit NF4 requires an NVIDIA GPU with CUDA; this machine reports torch.cuda.is_available() == False (torch 2.14.1+cpu). Run with --mode fp16, bf16 or fp32 to measure an unquantized model instead.",
+      "exit_code": 3,
+      "repeats": 3,
+      "deltas": {
+        "peak_memory_change_pct": null,
+        "weights_memory_change_pct": null,
+        "throughput_change_pct": null
+      }
+    }
+  ]
+}
