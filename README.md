@@ -67,9 +67,17 @@ bitsandbytes 4-bit needs an NVIDIA GPU and this machine has none. These CPU numb
 say nothing about GPU 4-bit performance; they show the harness measures and reports
 instead of asserting.
 
-Worth noticing: across four runs of this same code, the fp16-versus-fp32 speed
-difference on this machine moved between +82% and +86%, while the memory difference
-stayed at -28.5% every time. Speed needs repeats before you read anything into it.
+The result that has held across machines is memory: fp16 used 28.5% less peak memory
+than fp32, on this 1 vCPU machine and on the 2-thread machine an earlier run used,
+same weights and same command both times.
+
+Speed is not a result in that sense. The same code on the same model gave about +19%
+fp16 over fp32 on the 2-thread machine and about +86% on this 1 vCPU one, so the figure
+describes the box it ran on, not the model format. Neither number is a headline and
+neither is a claim about 4-bit loading, which this machine cannot run at all; 4-bit
+loading has no general speed benefit to publish here. Repeat runs before reading a
+speed difference: on the 2-thread machine the difference moved between +16% and +27%
+across four runs, on this one between +82% and +86%.
 
 ## Install
 
