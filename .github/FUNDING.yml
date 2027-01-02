@@ -1,1 +1,3 @@
-https://ossamamohamed-eg.github.io/Content-Creation-Infrastructure/
+# GitHub reads funding links from named keys; a bare URL is ignored and the
+# Sponsor button never appears.
+custom: ["https://ossamamohamed-eg.github.io/Content-Creation-Infrastructure/"]
